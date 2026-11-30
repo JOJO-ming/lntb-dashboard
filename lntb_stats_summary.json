@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30 13:38:35",
+  "generatedAt": "2026-11-30 16:39:51",
   "overview": {
-    "tenderTotal": 6334,
-    "bidderTotal": 6902,
-    "total": 13236,
+    "tenderTotal": 6342,
+    "bidderTotal": 6912,
+    "total": 13254,
     "cityCount": 15,
-    "totalInvestment": 43093.2,
-    "todayNew": 17,
-    "tendersWithInvest": 6327,
-    "biddersWithPrice": 6209,
+    "totalInvestment": 43096.6,
+    "todayNew": 35,
+    "tendersWithInvest": 6335,
+    "biddersWithPrice": 6219,
     "investCoverage": 99.9,
     "priceCoverage": 90.0
   },
@@ -80,44 +80,44 @@
     },
     {
       "month": "2026-11",
-      "tenderCount": 366,
-      "bidderCount": 533
+      "tenderCount": 374,
+      "bidderCount": 543
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2881,
+      "count": 2888,
       "pct": 21.8
     },
     {
       "name": "供排水及污水处理",
       "count": 2458,
-      "pct": 18.6
+      "pct": 18.5
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2410,
+      "count": 2413,
       "pct": 18.2
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1452,
+      "count": 1453,
       "pct": 11.0
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1428,
+      "count": 1429,
       "pct": 10.8
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1410,
+      "count": 1415,
       "pct": 10.7
     },
     {
       "name": "电力 & 能源工程",
-      "count": 436,
+      "count": 437,
       "pct": 3.3
     },
     {
@@ -144,12 +144,12 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4794,
+      "count": 4802,
       "pct": 69.5
     },
     {
       "name": "水网",
-      "count": 1183,
+      "count": 1184,
       "pct": 17.1
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "新型电网",
-      "count": 113,
+      "count": 114,
       "pct": 1.6
     },
     {
@@ -263,22 +263,22 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3127,
-      "pct": 24.2
+      "count": 3129,
+      "pct": 24.1
     },
     {
       "name": "大连",
-      "count": 1645,
+      "count": 1648,
       "pct": 12.7
     },
     {
       "name": "未知",
-      "count": 1277,
+      "count": 1279,
       "pct": 9.9
     },
     {
       "name": "朝阳",
-      "count": 1251,
+      "count": 1255,
       "pct": 9.7
     },
     {
@@ -288,12 +288,12 @@
     },
     {
       "name": "铁岭",
-      "count": 724,
+      "count": 725,
       "pct": 5.6
     },
     {
       "name": "葫芦岛",
-      "count": 715,
+      "count": 716,
       "pct": 5.5
     },
     {
@@ -303,7 +303,7 @@
     },
     {
       "name": "本溪",
-      "count": 530,
+      "count": 531,
       "pct": 4.1
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "name": "抚顺",
-      "count": 440,
+      "count": 441,
       "pct": 3.4
     },
     {
@@ -328,29 +328,29 @@
     },
     {
       "name": "盘锦",
-      "count": 328,
+      "count": 329,
       "pct": 2.5
     },
     {
       "name": "营口",
-      "count": 250,
+      "count": 251,
       "pct": 1.9
     }
   ],
   "typeDist": [
     {
       "name": "施工",
-      "count": 3097,
+      "count": 3100,
       "pct": 49.2
     },
     {
       "name": "监理",
-      "count": 977,
+      "count": 978,
       "pct": 15.5
     },
     {
       "name": "设计",
-      "count": 485,
+      "count": 486,
       "pct": 7.7
     },
     {
@@ -365,13 +365,13 @@
     },
     {
       "name": "其他",
-      "count": 262,
+      "count": 264,
       "pct": 4.2
     },
     {
       "name": "检验检测",
-      "count": 185,
-      "pct": 2.9
+      "count": 186,
+      "pct": 3.0
     },
     {
       "name": "勘察",
@@ -456,6 +456,11 @@
       "pct": 5.9
     },
     {
+      "name": "长兴岛",
+      "count": 178,
+      "pct": 5.8
+    },
+    {
       "name": "大东区",
       "count": 178,
       "pct": 5.8
@@ -463,11 +468,6 @@
     {
       "name": "和平区",
       "count": 178,
-      "pct": 5.8
-    },
-    {
-      "name": "长兴岛",
-      "count": 177,
       "pct": 5.8
     },
     {
