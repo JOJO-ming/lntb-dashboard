@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29 19:44:51",
+  "generatedAt": "2026-11-30 09:41:13",
   "overview": {
     "tenderTotal": 6331,
-    "bidderTotal": 6888,
-    "total": 13219,
+    "bidderTotal": 6895,
+    "total": 13226,
     "cityCount": 15,
     "totalInvestment": 43079.9,
-    "todayNew": 0,
+    "todayNew": 7,
     "tendersWithInvest": 6324,
-    "biddersWithPrice": 6195,
+    "biddersWithPrice": 6202,
     "investCoverage": 99.9,
     "priceCoverage": 89.9
   },
@@ -81,7 +81,7 @@
     {
       "month": "2026-11",
       "tenderCount": 363,
-      "bidderCount": 519
+      "bidderCount": 526
     }
   ],
   "sectorDist": [
@@ -92,12 +92,12 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2454,
+      "count": 2458,
       "pct": 18.6
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2406,
+      "count": 2408,
       "pct": 18.2
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1425,
+      "count": 1426,
       "pct": 10.8
     },
     {
@@ -123,7 +123,7 @@
     {
       "name": "供热工程",
       "count": 271,
-      "pct": 2.1
+      "pct": 2.0
     },
     {
       "name": "智能化 & 城市安全",
@@ -144,17 +144,17 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4790,
+      "count": 4792,
       "pct": 69.5
     },
     {
       "name": "水网",
-      "count": 1178,
+      "count": 1181,
       "pct": 17.1
     },
     {
       "name": "城市地下管网",
-      "count": 710,
+      "count": 712,
       "pct": 10.3
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "name": "辽宁恒旺建设工程有限公司",
-      "count": 21
+      "count": 22
     },
     {
       "name": "北京兴电国际工程管理有限公司",
@@ -226,6 +226,10 @@
     {
       "name": "祥泰（辽宁）建设工程管理有限公司",
       "count": 20
+    },
+    {
+      "name": "沈阳东启公路工程有限公司",
+      "count": 19
     },
     {
       "name": "沈阳市振东建设工程监理股份有限公司",
@@ -254,10 +258,6 @@
     {
       "name": "沈阳市给排水勘察设计研究院有限公司",
       "count": 18
-    },
-    {
-      "name": "沈阳东启公路工程有限公司",
-      "count": 18
     }
   ],
   "cityDist": [
@@ -268,17 +268,17 @@
     },
     {
       "name": "大连",
-      "count": 1643,
+      "count": 1644,
       "pct": 12.7
     },
     {
       "name": "未知",
-      "count": 1275,
+      "count": 1276,
       "pct": 9.9
     },
     {
       "name": "朝阳",
-      "count": 1249,
+      "count": 1251,
       "pct": 9.7
     },
     {
@@ -288,12 +288,12 @@
     },
     {
       "name": "铁岭",
-      "count": 722,
+      "count": 724,
       "pct": 5.6
     },
     {
       "name": "葫芦岛",
-      "count": 714,
+      "count": 715,
       "pct": 5.5
     },
     {
