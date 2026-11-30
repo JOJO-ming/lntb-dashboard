@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30 09:41:13",
+  "generatedAt": "2026-11-30 13:38:35",
   "overview": {
-    "tenderTotal": 6331,
-    "bidderTotal": 6895,
-    "total": 13226,
+    "tenderTotal": 6334,
+    "bidderTotal": 6902,
+    "total": 13236,
     "cityCount": 15,
-    "totalInvestment": 43079.9,
-    "todayNew": 7,
-    "tendersWithInvest": 6324,
-    "biddersWithPrice": 6202,
+    "totalInvestment": 43093.2,
+    "todayNew": 17,
+    "tendersWithInvest": 6327,
+    "biddersWithPrice": 6209,
     "investCoverage": 99.9,
-    "priceCoverage": 89.9
+    "priceCoverage": 90.0
   },
   "monthlyTrend": [
     {
@@ -80,14 +80,14 @@
     },
     {
       "month": "2026-11",
-      "tenderCount": 363,
-      "bidderCount": 526
+      "tenderCount": 366,
+      "bidderCount": 533
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2878,
+      "count": 2881,
       "pct": 21.8
     },
     {
@@ -97,17 +97,17 @@
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2408,
+      "count": 2410,
       "pct": 18.2
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1451,
+      "count": 1452,
       "pct": 11.0
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1426,
+      "count": 1428,
       "pct": 10.8
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "name": "智能化 & 城市安全",
-      "count": 196,
+      "count": 198,
       "pct": 1.5
     },
     {
@@ -144,17 +144,17 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4792,
+      "count": 4794,
       "pct": 69.5
     },
     {
       "name": "水网",
-      "count": 1181,
+      "count": 1183,
       "pct": 17.1
     },
     {
       "name": "城市地下管网",
-      "count": 712,
+      "count": 713,
       "pct": 10.3
     },
     {
@@ -164,12 +164,12 @@
     },
     {
       "name": "物流网",
-      "count": 58,
-      "pct": 0.8
+      "count": 59,
+      "pct": 0.9
     },
     {
       "name": "算力网",
-      "count": 36,
+      "count": 37,
       "pct": 0.5
     },
     {
@@ -263,17 +263,17 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3120,
-      "pct": 24.1
+      "count": 3127,
+      "pct": 24.2
     },
     {
       "name": "大连",
-      "count": 1644,
+      "count": 1645,
       "pct": 12.7
     },
     {
       "name": "未知",
-      "count": 1276,
+      "count": 1277,
       "pct": 9.9
     },
     {
@@ -318,7 +318,7 @@
     },
     {
       "name": "辽阳",
-      "count": 413,
+      "count": 414,
       "pct": 3.2
     },
     {
@@ -340,7 +340,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3095,
+      "count": 3097,
       "pct": 49.2
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "name": "工程总承包（EPC）",
-      "count": 430,
+      "count": 431,
       "pct": 6.8
     },
     {
@@ -427,8 +427,8 @@
     },
     {
       "name": "于洪区",
-      "count": 257,
-      "pct": 8.4
+      "count": 259,
+      "pct": 8.5
     },
     {
       "name": "北票市",
@@ -456,17 +456,17 @@
       "pct": 5.9
     },
     {
+      "name": "大东区",
+      "count": 178,
+      "pct": 5.8
+    },
+    {
       "name": "和平区",
       "count": 178,
       "pct": 5.8
     },
     {
       "name": "长兴岛",
-      "count": 177,
-      "pct": 5.8
-    },
-    {
-      "name": "大东区",
       "count": 177,
       "pct": 5.8
     },
