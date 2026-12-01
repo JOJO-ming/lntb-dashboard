@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30 16:39:51",
+  "generatedAt": "2026-12-01 09:53:15",
   "overview": {
     "tenderTotal": 6342,
-    "bidderTotal": 6912,
-    "total": 13254,
+    "bidderTotal": 6928,
+    "total": 13270,
     "cityCount": 15,
     "totalInvestment": 43096.6,
-    "todayNew": 35,
+    "todayNew": 16,
     "tendersWithInvest": 6335,
-    "biddersWithPrice": 6219,
+    "biddersWithPrice": 6234,
     "investCoverage": 99.9,
     "priceCoverage": 90.0
   },
@@ -82,28 +82,33 @@
       "month": "2026-11",
       "tenderCount": 374,
       "bidderCount": 543
+    },
+    {
+      "month": "2026-12",
+      "tenderCount": 0,
+      "bidderCount": 16
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2888,
+      "count": 2892,
       "pct": 21.8
     },
     {
       "name": "供排水及污水处理",
-      "count": 2458,
-      "pct": 18.5
+      "count": 2466,
+      "pct": 18.6
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2413,
+      "count": 2414,
       "pct": 18.2
     },
     {
       "name": "城市更新 & 老旧改造",
       "count": 1453,
-      "pct": 11.0
+      "pct": 10.9
     },
     {
       "name": "生态环保 & 农林水利",
@@ -112,7 +117,7 @@
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1415,
+      "count": 1417,
       "pct": 10.7
     },
     {
@@ -122,7 +127,7 @@
     },
     {
       "name": "供热工程",
-      "count": 271,
+      "count": 272,
       "pct": 2.0
     },
     {
@@ -144,17 +149,17 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4802,
+      "count": 4812,
       "pct": 69.5
     },
     {
       "name": "水网",
-      "count": 1184,
+      "count": 1188,
       "pct": 17.1
     },
     {
       "name": "城市地下管网",
-      "count": 713,
+      "count": 714,
       "pct": 10.3
     },
     {
@@ -164,7 +169,7 @@
     },
     {
       "name": "物流网",
-      "count": 59,
+      "count": 60,
       "pct": 0.9
     },
     {
@@ -224,6 +229,10 @@
       "count": 21
     },
     {
+      "name": "沈阳中天水利工程有限公司",
+      "count": 20
+    },
+    {
       "name": "祥泰（辽宁）建设工程管理有限公司",
       "count": 20
     },
@@ -233,10 +242,6 @@
     },
     {
       "name": "沈阳市振东建设工程监理股份有限公司",
-      "count": 19
-    },
-    {
-      "name": "沈阳中天水利工程有限公司",
       "count": 19
     },
     {
@@ -263,7 +268,7 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3129,
+      "count": 3131,
       "pct": 24.1
     },
     {
@@ -278,7 +283,7 @@
     },
     {
       "name": "朝阳",
-      "count": 1255,
+      "count": 1259,
       "pct": 9.7
     },
     {
@@ -288,12 +293,12 @@
     },
     {
       "name": "铁岭",
-      "count": 725,
+      "count": 731,
       "pct": 5.6
     },
     {
       "name": "葫芦岛",
-      "count": 716,
+      "count": 717,
       "pct": 5.5
     },
     {
@@ -303,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 531,
+      "count": 533,
       "pct": 4.1
     },
     {
@@ -318,7 +323,7 @@
     },
     {
       "name": "辽阳",
-      "count": 414,
+      "count": 415,
       "pct": 3.2
     },
     {
@@ -417,7 +422,7 @@
   "districtDist": [
     {
       "name": "朝阳县",
-      "count": 354,
+      "count": 355,
       "pct": 11.6
     },
     {
@@ -447,7 +452,7 @@
     },
     {
       "name": "建昌县",
-      "count": 182,
+      "count": 183,
       "pct": 6.0
     },
     {
@@ -472,7 +477,7 @@
     },
     {
       "name": "昌图县",
-      "count": 173,
+      "count": 174,
       "pct": 5.7
     },
     {
