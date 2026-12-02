@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02 09:47:30",
+  "generatedAt": "2026-12-02 09:52:28",
   "overview": {
-    "tenderTotal": 6360,
+    "tenderTotal": 6363,
     "bidderTotal": 6978,
-    "total": 13338,
+    "total": 13341,
     "cityCount": 15,
-    "totalInvestment": 43126.3,
+    "totalInvestment": 43128.3,
     "todayNew": 1,
-    "tendersWithInvest": 6353,
+    "tendersWithInvest": 6356,
     "biddersWithPrice": 6284,
     "investCoverage": 99.9,
     "priceCoverage": 90.1
@@ -85,14 +85,14 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 18,
+      "tenderCount": 21,
       "bidderCount": 66
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2905,
+      "count": 2907,
       "pct": 21.8
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2420,
+      "count": 2421,
       "pct": 18.1
     },
     {
@@ -269,11 +269,11 @@
     {
       "name": "沈阳",
       "count": 3137,
-      "pct": 24.1
+      "pct": 24.0
     },
     {
       "name": "大连",
-      "count": 1661,
+      "count": 1662,
       "pct": 12.7
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "朝阳",
-      "count": 1266,
+      "count": 1268,
       "pct": 9.7
     },
     {
@@ -345,12 +345,12 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3107,
+      "count": 3108,
       "pct": 49.2
     },
     {
       "name": "监理",
-      "count": 980,
+      "count": 981,
       "pct": 15.5
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "name": "材料设备采购",
-      "count": 468,
+      "count": 469,
       "pct": 7.4
     },
     {
@@ -437,8 +437,8 @@
     },
     {
       "name": "北票市",
-      "count": 216,
-      "pct": 7.0
+      "count": 218,
+      "pct": 7.1
     },
     {
       "name": "浑南区",
