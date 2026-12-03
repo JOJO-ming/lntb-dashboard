@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03 10:31:47",
+  "generatedAt": "2026-12-03 13:37:00",
   "overview": {
-    "tenderTotal": 6379,
+    "tenderTotal": 6381,
     "bidderTotal": 6985,
-    "total": 13364,
+    "total": 13366,
     "cityCount": 15,
-    "totalInvestment": 43149.0,
-    "todayNew": 0,
-    "tendersWithInvest": 6372,
+    "totalInvestment": 43167.5,
+    "todayNew": 2,
+    "tendersWithInvest": 6374,
     "biddersWithPrice": 6291,
     "investCoverage": 99.9,
     "priceCoverage": 90.1
@@ -85,14 +85,14 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 37,
+      "tenderCount": 39,
       "bidderCount": 73
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2915,
+      "count": 2916,
       "pct": 21.8
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1460,
+      "count": 1461,
       "pct": 10.9
     },
     {
@@ -273,12 +273,12 @@
     },
     {
       "name": "大连",
-      "count": 1662,
+      "count": 1663,
       "pct": 12.7
     },
     {
       "name": "未知",
-      "count": 1286,
+      "count": 1287,
       "pct": 9.8
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3111,
+      "count": 3112,
       "pct": 49.1
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "name": "工程总承包（EPC）",
-      "count": 436,
+      "count": 437,
       "pct": 6.9
     },
     {
@@ -482,7 +482,7 @@
     },
     {
       "name": "金普新区",
-      "count": 171,
+      "count": 172,
       "pct": 5.6
     },
     {
