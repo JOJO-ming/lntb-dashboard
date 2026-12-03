@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02 15:53:02",
+  "generatedAt": "2026-12-03 10:17:30",
   "overview": {
-    "tenderTotal": 6373,
+    "tenderTotal": 6379,
     "bidderTotal": 6985,
-    "total": 13358,
+    "total": 13364,
     "cityCount": 15,
-    "totalInvestment": 43134.3,
-    "todayNew": 18,
-    "tendersWithInvest": 6366,
+    "totalInvestment": 43149.0,
+    "todayNew": 0,
+    "tendersWithInvest": 6372,
     "biddersWithPrice": 6291,
     "investCoverage": 99.9,
     "priceCoverage": 90.1
@@ -85,14 +85,14 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 31,
+      "tenderCount": 37,
       "bidderCount": 73
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2911,
+      "count": 2915,
       "pct": 21.8
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1425,
+      "count": 1427,
       "pct": 10.7
     },
     {
@@ -268,7 +268,7 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3143,
+      "count": 3145,
       "pct": 24.1
     },
     {
@@ -288,7 +288,7 @@
     },
     {
       "name": "锦州",
-      "count": 792,
+      "count": 796,
       "pct": 6.1
     },
     {
@@ -299,7 +299,7 @@
     {
       "name": "葫芦岛",
       "count": 725,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "丹东",
@@ -365,8 +365,8 @@
     },
     {
       "name": "工程总承包（EPC）",
-      "count": 431,
-      "pct": 6.8
+      "count": 436,
+      "pct": 6.9
     },
     {
       "name": "其他",
@@ -410,7 +410,7 @@
     },
     {
       "name": "项目管理",
-      "count": 19,
+      "count": 20,
       "pct": 0.3
     },
     {
