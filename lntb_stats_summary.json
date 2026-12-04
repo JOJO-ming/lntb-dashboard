@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03 16:41:50",
+  "generatedAt": "2026-12-04 09:45:56",
   "overview": {
     "tenderTotal": 6407,
-    "bidderTotal": 6985,
-    "total": 13392,
+    "bidderTotal": 6987,
+    "total": 13394,
     "cityCount": 15,
     "totalInvestment": 43188.0,
-    "todayNew": 28,
+    "todayNew": 2,
     "tendersWithInvest": 6400,
-    "biddersWithPrice": 6291,
+    "biddersWithPrice": 6293,
     "investCoverage": 99.9,
     "priceCoverage": 90.1
   },
@@ -86,7 +86,7 @@
     {
       "month": "2026-12",
       "tenderCount": 65,
-      "bidderCount": 73
+      "bidderCount": 75
     }
   ],
   "sectorDist": [
@@ -97,7 +97,7 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2488,
+      "count": 2489,
       "pct": 18.6
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1448,
+      "count": 1449,
       "pct": 10.8
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4846,
+      "count": 4847,
       "pct": 69.4
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "城市地下管网",
-      "count": 719,
+      "count": 720,
       "pct": 10.3
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "朝阳",
-      "count": 1274,
+      "count": 1275,
       "pct": 9.7
     },
     {
@@ -293,7 +293,7 @@
     },
     {
       "name": "铁岭",
-      "count": 736,
+      "count": 737,
       "pct": 5.6
     },
     {
@@ -422,7 +422,7 @@
   "districtDist": [
     {
       "name": "朝阳县",
-      "count": 356,
+      "count": 357,
       "pct": 11.6
     },
     {
