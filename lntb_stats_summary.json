@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08 16:54:17",
+  "generatedAt": "2026-12-09 09:44:47",
   "overview": {
-    "tenderTotal": 6464,
+    "tenderTotal": 6468,
     "bidderTotal": 7048,
-    "total": 13512,
+    "total": 13516,
     "cityCount": 15,
-    "totalInvestment": 43514.0,
-    "todayNew": 41,
-    "tendersWithInvest": 6457,
+    "totalInvestment": 43787.4,
+    "todayNew": 0,
+    "tendersWithInvest": 6461,
     "biddersWithPrice": 6354,
     "investCoverage": 99.9,
     "priceCoverage": 90.2
@@ -85,14 +85,14 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 122,
+      "tenderCount": 126,
       "bidderCount": 136
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 2949,
+      "count": 2951,
       "pct": 21.8
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2441,
+      "count": 2442,
       "pct": 18.1
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "name": "电力 & 能源工程",
-      "count": 446,
+      "count": 447,
       "pct": 3.3
     },
     {
@@ -268,7 +268,7 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3174,
+      "count": 3176,
       "pct": 24.0
     },
     {
@@ -303,7 +303,7 @@
     },
     {
       "name": "丹东",
-      "count": 604,
+      "count": 605,
       "pct": 4.6
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "name": "鞍山",
-      "count": 397,
+      "count": 398,
       "pct": 3.0
     },
     {
@@ -346,21 +346,21 @@
     {
       "name": "施工",
       "count": 3157,
-      "pct": 49.2
+      "pct": 49.1
     },
     {
       "name": "监理",
-      "count": 992,
-      "pct": 15.4
+      "count": 993,
+      "pct": 15.5
     },
     {
       "name": "设计",
-      "count": 495,
+      "count": 496,
       "pct": 7.7
     },
     {
       "name": "材料设备采购",
-      "count": 481,
+      "count": 482,
       "pct": 7.5
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "name": "其他",
-      "count": 269,
+      "count": 270,
       "pct": 4.2
     },
     {
