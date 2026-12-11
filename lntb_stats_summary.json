@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11 13:45:14",
+  "generatedAt": "2026-12-11 13:58:41",
   "overview": {
-    "tenderTotal": 6534,
+    "tenderTotal": 6535,
     "bidderTotal": 7069,
-    "total": 13603,
+    "total": 13604,
     "cityCount": 15,
-    "totalInvestment": 43928.4,
-    "todayNew": 19,
-    "tendersWithInvest": 6527,
+    "totalInvestment": 44080.1,
+    "todayNew": 20,
+    "tendersWithInvest": 6528,
     "biddersWithPrice": 6375,
     "investCoverage": 99.9,
     "priceCoverage": 90.2
@@ -85,7 +85,7 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 192,
+      "tenderCount": 193,
       "bidderCount": 157
     }
   ],
@@ -142,7 +142,7 @@
     },
     {
       "name": "文旅 & 公服配套",
-      "count": 135,
+      "count": 136,
       "pct": 1.0
     }
   ],
@@ -268,7 +268,7 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3201,
+      "count": 3202,
       "pct": 24.1
     },
     {
@@ -375,7 +375,7 @@
     },
     {
       "name": "检验检测",
-      "count": 190,
+      "count": 191,
       "pct": 2.9
     },
     {
