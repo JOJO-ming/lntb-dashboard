@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11 13:58:41",
+  "generatedAt": "2026-12-11 16:46:39",
   "overview": {
-    "tenderTotal": 6535,
+    "tenderTotal": 6538,
     "bidderTotal": 7069,
-    "total": 13604,
+    "total": 13607,
     "cityCount": 15,
-    "totalInvestment": 44080.1,
-    "todayNew": 20,
-    "tendersWithInvest": 6528,
+    "totalInvestment": 44098.9,
+    "todayNew": 23,
+    "tendersWithInvest": 6531,
     "biddersWithPrice": 6375,
     "investCoverage": 99.9,
     "priceCoverage": 90.2
@@ -85,7 +85,7 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 193,
+      "tenderCount": 196,
       "bidderCount": 157
     }
   ],
@@ -97,12 +97,12 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2535,
+      "count": 2536,
       "pct": 18.6
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2452,
+      "count": 2453,
       "pct": 18.0
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1460,
+      "count": 1461,
       "pct": 10.7
     },
     {
@@ -268,12 +268,12 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3202,
+      "count": 3203,
       "pct": 24.1
     },
     {
       "name": "大连",
-      "count": 1687,
+      "count": 1689,
       "pct": 12.7
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3173,
+      "count": 3174,
       "pct": 48.9
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "name": "设计",
-      "count": 508,
+      "count": 509,
       "pct": 7.8
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "name": "其他",
-      "count": 272,
+      "count": 273,
       "pct": 4.2
     },
     {
@@ -428,7 +428,7 @@
     {
       "name": "铁西区",
       "count": 294,
-      "pct": 9.5
+      "pct": 9.4
     },
     {
       "name": "于洪区",
@@ -461,17 +461,17 @@
       "pct": 5.9
     },
     {
+      "name": "长兴岛",
+      "count": 181,
+      "pct": 5.8
+    },
+    {
       "name": "和平区",
       "count": 180,
       "pct": 5.8
     },
     {
       "name": "昌图县",
-      "count": 180,
-      "pct": 5.8
-    },
-    {
-      "name": "长兴岛",
       "count": 180,
       "pct": 5.8
     },
