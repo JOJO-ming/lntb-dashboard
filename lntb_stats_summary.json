@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15 17:03:34",
+  "generatedAt": "2026-12-16 09:36:10",
   "overview": {
-    "tenderTotal": 6564,
-    "bidderTotal": 7147,
-    "total": 13711,
+    "tenderTotal": 6565,
+    "bidderTotal": 7149,
+    "total": 13714,
     "cityCount": 15,
     "totalInvestment": 44146.7,
-    "todayNew": 69,
-    "tendersWithInvest": 6557,
-    "biddersWithPrice": 6453,
+    "todayNew": 0,
+    "tendersWithInvest": 6558,
+    "biddersWithPrice": 6455,
     "investCoverage": 99.9,
     "priceCoverage": 90.3
   },
@@ -85,8 +85,8 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 222,
-      "bidderCount": 235
+      "tenderCount": 223,
+      "bidderCount": 237
     }
   ],
   "sectorDist": [
@@ -97,7 +97,7 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2563,
+      "count": 2564,
       "pct": 18.7
     },
     {
@@ -106,12 +106,12 @@
       "pct": 18.0
     },
     {
-      "name": "房屋建筑（房建）",
-      "count": 1482,
+      "name": "生态环保 & 农林水利",
+      "count": 1483,
       "pct": 10.8
     },
     {
-      "name": "生态环保 & 农林水利",
+      "name": "房屋建筑（房建）",
       "count": 1482,
       "pct": 10.8
     },
@@ -132,7 +132,7 @@
     },
     {
       "name": "智能化 & 城市安全",
-      "count": 205,
+      "count": 206,
       "pct": 1.5
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4953,
+      "count": 4954,
       "pct": 69.3
     },
     {
@@ -179,8 +179,8 @@
     },
     {
       "name": "新一代通信网",
-      "count": 3,
-      "pct": 0.0
+      "count": 4,
+      "pct": 0.1
     }
   ],
   "winnerRanking": [
@@ -268,7 +268,7 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3230,
+      "count": 3231,
       "pct": 24.1
     },
     {
@@ -283,7 +283,7 @@
     },
     {
       "name": "朝阳",
-      "count": 1310,
+      "count": 1311,
       "pct": 9.8
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "name": "鞍山",
-      "count": 399,
+      "count": 400,
       "pct": 3.0
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3179,
+      "count": 3180,
       "pct": 48.7
     },
     {
