@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18 14:35:40",
+  "generatedAt": "2026-12-18 14:41:34",
   "overview": {
-    "tenderTotal": 6614,
+    "tenderTotal": 6616,
     "bidderTotal": 7171,
-    "total": 13785,
+    "total": 13787,
     "cityCount": 15,
-    "totalInvestment": 44504.0,
-    "todayNew": 21,
-    "tendersWithInvest": 6607,
+    "totalInvestment": 44508.7,
+    "todayNew": 23,
+    "tendersWithInvest": 6609,
     "biddersWithPrice": 6477,
     "investCoverage": 99.9,
     "priceCoverage": 90.3
@@ -85,7 +85,7 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 272,
+      "tenderCount": 274,
       "bidderCount": 259
     }
   ],
@@ -107,8 +107,8 @@
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1495,
-      "pct": 10.8
+      "count": 1497,
+      "pct": 10.9
     },
     {
       "name": "生态环保 & 农林水利",
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1715,
+      "count": 1717,
       "pct": 12.7
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3203,
+      "count": 3205,
       "pct": 48.7
     },
     {
@@ -487,7 +487,7 @@
     },
     {
       "name": "普兰店区",
-      "count": 173,
+      "count": 174,
       "pct": 5.5
     },
     {
