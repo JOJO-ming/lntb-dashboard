@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18 14:41:34",
+  "generatedAt": "2026-12-18 16:37:38",
   "overview": {
-    "tenderTotal": 6616,
-    "bidderTotal": 7171,
-    "total": 13787,
+    "tenderTotal": 6618,
+    "bidderTotal": 7172,
+    "total": 13790,
     "cityCount": 15,
-    "totalInvestment": 44508.7,
-    "todayNew": 23,
-    "tendersWithInvest": 6609,
-    "biddersWithPrice": 6477,
+    "totalInvestment": 44513.2,
+    "todayNew": 26,
+    "tendersWithInvest": 6611,
+    "biddersWithPrice": 6478,
     "investCoverage": 99.9,
     "priceCoverage": 90.3
   },
@@ -85,19 +85,19 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 274,
-      "bidderCount": 259
+      "tenderCount": 276,
+      "bidderCount": 260
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3017,
+      "count": 3018,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2583,
+      "count": 2585,
       "pct": 18.7
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "城市地下管网",
-      "count": 738,
+      "count": 739,
       "pct": 10.3
     },
     {
@@ -273,12 +273,12 @@
     },
     {
       "name": "大连",
-      "count": 1717,
+      "count": 1718,
       "pct": 12.7
     },
     {
       "name": "未知",
-      "count": 1345,
+      "count": 1346,
       "pct": 10.0
     },
     {
@@ -288,7 +288,7 @@
     },
     {
       "name": "锦州",
-      "count": 809,
+      "count": 810,
       "pct": 6.0
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3205,
+      "count": 3206,
       "pct": 48.7
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "name": "设计",
-      "count": 513,
+      "count": 514,
       "pct": 7.8
     },
     {
