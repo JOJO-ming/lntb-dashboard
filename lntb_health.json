@@ -1,7 +1,7 @@
 {
   "tenderLatestDate": "2026-12-18",
-  "staleDays": 0,
-  "alert": false,
+  "staleDays": 3,
+  "alert": true,
   "thresholdDays": 2,
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-21"
 }

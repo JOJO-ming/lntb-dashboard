@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18 16:37:38",
+  "generatedAt": "2026-12-21 01:12:11",
   "overview": {
-    "tenderTotal": 6618,
-    "bidderTotal": 7172,
-    "total": 13790,
+    "tenderTotal": 6619,
+    "bidderTotal": 7173,
+    "total": 13792,
     "cityCount": 15,
     "totalInvestment": 44513.2,
-    "todayNew": 26,
-    "tendersWithInvest": 6611,
-    "biddersWithPrice": 6478,
+    "todayNew": 0,
+    "tendersWithInvest": 6612,
+    "biddersWithPrice": 6479,
     "investCoverage": 99.9,
     "priceCoverage": 90.3
   },
@@ -85,14 +85,14 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 276,
-      "bidderCount": 260
+      "tenderCount": 277,
+      "bidderCount": 261
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3018,
+      "count": 3019,
       "pct": 21.9
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1484,
+      "count": 1485,
       "pct": 10.8
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 4970,
+      "count": 4971,
       "pct": 69.3
     },
     {
@@ -278,7 +278,7 @@
     },
     {
       "name": "未知",
-      "count": 1346,
+      "count": 1347,
       "pct": 10.0
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 552,
+      "count": 553,
       "pct": 4.1
     },
     {
@@ -345,8 +345,8 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3206,
-      "pct": 48.7
+      "count": 3207,
+      "pct": 48.8
     },
     {
       "name": "监理",
