@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21 01:27:35",
+  "generatedAt": "2026-12-21 09:41:24",
   "overview": {
     "tenderTotal": 6619,
-    "bidderTotal": 7173,
-    "total": 13792,
+    "bidderTotal": 7176,
+    "total": 13795,
     "cityCount": 15,
     "totalInvestment": 44513.2,
-    "todayNew": 0,
+    "todayNew": 3,
     "tendersWithInvest": 6612,
-    "biddersWithPrice": 6479,
+    "biddersWithPrice": 6482,
     "investCoverage": 99.9,
     "priceCoverage": 90.3
   },
@@ -86,7 +86,7 @@
     {
       "month": "2026-12",
       "tenderCount": 277,
-      "bidderCount": 261
+      "bidderCount": 264
     }
   ],
   "sectorDist": [
@@ -97,8 +97,8 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2585,
-      "pct": 18.7
+      "count": 2587,
+      "pct": 18.8
     },
     {
       "name": "市政道路 & 园区基建",
@@ -122,7 +122,7 @@
     },
     {
       "name": "电力 & 能源工程",
-      "count": 452,
+      "count": 453,
       "pct": 3.3
     },
     {
@@ -154,17 +154,17 @@
     },
     {
       "name": "水网",
-      "count": 1240,
+      "count": 1241,
       "pct": 17.3
     },
     {
       "name": "城市地下管网",
-      "count": 739,
+      "count": 740,
       "pct": 10.3
     },
     {
       "name": "新型电网",
-      "count": 116,
+      "count": 117,
       "pct": 1.6
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1718,
+      "count": 1719,
       "pct": 12.7
     },
     {
@@ -293,7 +293,7 @@
     },
     {
       "name": "铁岭",
-      "count": 769,
+      "count": 770,
       "pct": 5.7
     },
     {
@@ -303,7 +303,7 @@
     },
     {
       "name": "丹东",
-      "count": 611,
+      "count": 612,
       "pct": 4.5
     },
     {
@@ -324,7 +324,7 @@
     {
       "name": "辽阳",
       "count": 425,
-      "pct": 3.2
+      "pct": 3.1
     },
     {
       "name": "鞍山",
