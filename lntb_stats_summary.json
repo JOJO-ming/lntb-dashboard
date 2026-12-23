@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22 16:41:48",
+  "generatedAt": "2026-12-23 09:38:50",
   "overview": {
     "tenderTotal": 6658,
-    "bidderTotal": 7242,
-    "total": 13900,
+    "bidderTotal": 7244,
+    "total": 13902,
     "cityCount": 15,
     "totalInvestment": 44759.5,
-    "todayNew": 56,
+    "todayNew": 1,
     "tendersWithInvest": 6651,
-    "biddersWithPrice": 6548,
+    "biddersWithPrice": 6550,
     "investCoverage": 99.9,
     "priceCoverage": 90.4
   },
@@ -86,7 +86,7 @@
     {
       "month": "2026-12",
       "tenderCount": 316,
-      "bidderCount": 330
+      "bidderCount": 332
     }
   ],
   "sectorDist": [
@@ -97,12 +97,12 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2620,
-      "pct": 18.8
+      "count": 2621,
+      "pct": 18.9
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2483,
+      "count": 2484,
       "pct": 17.9
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5013,
+      "count": 5015,
       "pct": 69.2
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1731,
+      "count": 1733,
       "pct": 12.7
     },
     {
@@ -443,7 +443,7 @@
     {
       "name": "浑南区",
       "count": 195,
-      "pct": 6.2
+      "pct": 6.1
     },
     {
       "name": "昌图县",
@@ -461,14 +461,14 @@
       "pct": 5.9
     },
     {
-      "name": "皇姑区",
+      "name": "长兴岛",
       "count": 186,
       "pct": 5.9
     },
     {
-      "name": "长兴岛",
-      "count": 185,
-      "pct": 5.8
+      "name": "皇姑区",
+      "count": 186,
+      "pct": 5.9
     },
     {
       "name": "开原市",
@@ -482,8 +482,8 @@
     },
     {
       "name": "金普新区",
-      "count": 179,
-      "pct": 5.6
+      "count": 180,
+      "pct": 5.7
     },
     {
       "name": "普兰店区",
