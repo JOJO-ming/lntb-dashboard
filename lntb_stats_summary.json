@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23 13:38:12",
+  "generatedAt": "2026-12-23 16:48:50",
   "overview": {
-    "tenderTotal": 6661,
-    "bidderTotal": 7247,
-    "total": 13908,
+    "tenderTotal": 6674,
+    "bidderTotal": 7252,
+    "total": 13926,
     "cityCount": 15,
-    "totalInvestment": 44760.0,
-    "todayNew": 7,
-    "tendersWithInvest": 6654,
-    "biddersWithPrice": 6553,
+    "totalInvestment": 44790.5,
+    "todayNew": 26,
+    "tendersWithInvest": 6667,
+    "biddersWithPrice": 6558,
     "investCoverage": 99.9,
     "priceCoverage": 90.4
   },
@@ -85,44 +85,44 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 319,
-      "bidderCount": 335
+      "tenderCount": 332,
+      "bidderCount": 340
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3051,
+      "count": 3054,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2625,
+      "count": 2631,
       "pct": 18.9
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2484,
-      "pct": 17.9
+      "count": 2485,
+      "pct": 17.8
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1501,
+      "count": 1505,
       "pct": 10.8
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1498,
+      "count": 1499,
       "pct": 10.8
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1494,
+      "count": 1496,
       "pct": 10.7
     },
     {
       "name": "电力 & 能源工程",
-      "count": 455,
+      "count": 456,
       "pct": 3.3
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5018,
+      "count": 5021,
       "pct": 69.2
     },
     {
@@ -159,8 +159,8 @@
     },
     {
       "name": "城市地下管网",
-      "count": 757,
-      "pct": 10.4
+      "count": 759,
+      "pct": 10.5
     },
     {
       "name": "新型电网",
@@ -186,7 +186,7 @@
   "winnerRanking": [
     {
       "name": "大连泛华建设咨询管理有限公司",
-      "count": 62
+      "count": 63
     },
     {
       "name": "辽宁城建设计院有限公司",
@@ -268,22 +268,22 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3275,
+      "count": 3278,
       "pct": 24.1
     },
     {
       "name": "大连",
-      "count": 1735,
+      "count": 1738,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1369,
+      "count": 1374,
       "pct": 10.1
     },
     {
       "name": "朝阳",
-      "count": 1320,
+      "count": 1321,
       "pct": 9.7
     },
     {
@@ -293,12 +293,12 @@
     },
     {
       "name": "铁岭",
-      "count": 781,
+      "count": 783,
       "pct": 5.7
     },
     {
       "name": "葫芦岛",
-      "count": 752,
+      "count": 753,
       "pct": 5.5
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "name": "阜新",
-      "count": 487,
+      "count": 489,
       "pct": 3.6
     },
     {
@@ -323,7 +323,7 @@
     },
     {
       "name": "辽阳",
-      "count": 426,
+      "count": 427,
       "pct": 3.1
     },
     {
@@ -345,28 +345,28 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3223,
-      "pct": 48.7
+      "count": 3226,
+      "pct": 48.6
     },
     {
       "name": "监理",
-      "count": 1021,
+      "count": 1023,
       "pct": 15.4
     },
     {
       "name": "设计",
-      "count": 520,
+      "count": 526,
       "pct": 7.9
     },
     {
       "name": "材料设备采购",
-      "count": 507,
+      "count": 509,
       "pct": 7.7
     },
     {
       "name": "工程总承包（EPC）",
       "count": 454,
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "name": "其他",
@@ -422,7 +422,7 @@
   "districtDist": [
     {
       "name": "朝阳县",
-      "count": 364,
+      "count": 365,
       "pct": 11.5
     },
     {
@@ -447,7 +447,7 @@
     },
     {
       "name": "昌图县",
-      "count": 192,
+      "count": 193,
       "pct": 6.1
     },
     {
@@ -492,8 +492,8 @@
     },
     {
       "name": "瓦房店市",
-      "count": 160,
-      "pct": 5.0
+      "count": 161,
+      "pct": 5.1
     }
   ]
 }
