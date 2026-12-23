@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23 09:38:50",
+  "generatedAt": "2026-12-23 13:38:12",
   "overview": {
-    "tenderTotal": 6658,
-    "bidderTotal": 7244,
-    "total": 13902,
+    "tenderTotal": 6661,
+    "bidderTotal": 7247,
+    "total": 13908,
     "cityCount": 15,
-    "totalInvestment": 44759.5,
-    "todayNew": 1,
-    "tendersWithInvest": 6651,
-    "biddersWithPrice": 6550,
+    "totalInvestment": 44760.0,
+    "todayNew": 7,
+    "tendersWithInvest": 6654,
+    "biddersWithPrice": 6553,
     "investCoverage": 99.9,
     "priceCoverage": 90.4
   },
@@ -85,19 +85,19 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 316,
-      "bidderCount": 332
+      "tenderCount": 319,
+      "bidderCount": 335
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3050,
+      "count": 3051,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2621,
+      "count": 2625,
       "pct": 18.9
     },
     {
@@ -142,14 +142,14 @@
     },
     {
       "name": "文旅 & 公服配套",
-      "count": 140,
+      "count": 141,
       "pct": 1.0
     }
   ],
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5015,
+      "count": 5018,
       "pct": 69.2
     },
     {
@@ -160,7 +160,7 @@
     {
       "name": "城市地下管网",
       "count": 757,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "新型电网",
@@ -273,12 +273,12 @@
     },
     {
       "name": "大连",
-      "count": 1733,
-      "pct": 12.7
+      "count": 1735,
+      "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1367,
+      "count": 1369,
       "pct": 10.1
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 559,
+      "count": 560,
       "pct": 4.1
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3221,
+      "count": 3223,
       "pct": 48.7
     },
     {
@@ -355,8 +355,8 @@
     },
     {
       "name": "设计",
-      "count": 519,
-      "pct": 7.8
+      "count": 520,
+      "pct": 7.9
     },
     {
       "name": "材料设备采购",
@@ -433,7 +433,7 @@
     {
       "name": "于洪区",
       "count": 268,
-      "pct": 8.5
+      "pct": 8.4
     },
     {
       "name": "北票市",
@@ -492,7 +492,7 @@
     },
     {
       "name": "瓦房店市",
-      "count": 158,
+      "count": 160,
       "pct": 5.0
     }
   ]
