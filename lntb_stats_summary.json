@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23 16:48:50",
+  "generatedAt": "2026-12-24 09:47:06",
   "overview": {
-    "tenderTotal": 6674,
-    "bidderTotal": 7252,
-    "total": 13926,
+    "tenderTotal": 6675,
+    "bidderTotal": 7253,
+    "total": 13928,
     "cityCount": 15,
     "totalInvestment": 44790.5,
-    "todayNew": 26,
+    "todayNew": 1,
     "tendersWithInvest": 6667,
     "biddersWithPrice": 6558,
     "investCoverage": 99.9,
@@ -85,8 +85,8 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 332,
-      "bidderCount": 340
+      "tenderCount": 333,
+      "bidderCount": 341
     }
   ],
   "sectorDist": [
@@ -97,7 +97,7 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2631,
+      "count": 2632,
       "pct": 18.9
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1496,
+      "count": 1497,
       "pct": 10.7
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5021,
+      "count": 5022,
       "pct": 69.2
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "name": "葫芦岛",
-      "count": 753,
+      "count": 754,
       "pct": 5.5
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 560,
+      "count": 561,
       "pct": 4.1
     },
     {
@@ -345,8 +345,8 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3226,
-      "pct": 48.6
+      "count": 3227,
+      "pct": 48.7
     },
     {
       "name": "监理",
