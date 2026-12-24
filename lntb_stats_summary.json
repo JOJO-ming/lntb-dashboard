@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24 09:55:33",
+  "generatedAt": "2026-12-24 13:38:02",
   "overview": {
-    "tenderTotal": 6675,
+    "tenderTotal": 6686,
     "bidderTotal": 7253,
-    "total": 13928,
+    "total": 13939,
     "cityCount": 15,
-    "totalInvestment": 44790.5,
-    "todayNew": 1,
-    "tendersWithInvest": 6668,
+    "totalInvestment": 44806.4,
+    "todayNew": 12,
+    "tendersWithInvest": 6679,
     "biddersWithPrice": 6559,
     "investCoverage": 99.9,
     "priceCoverage": 90.4
@@ -85,19 +85,19 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 333,
+      "tenderCount": 344,
       "bidderCount": 341
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3054,
+      "count": 3057,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2632,
+      "count": 2635,
       "pct": 18.9
     },
     {
@@ -107,12 +107,12 @@
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1505,
+      "count": 1509,
       "pct": 10.8
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1499,
+      "count": 1500,
       "pct": 10.8
     },
     {
@@ -268,17 +268,17 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3278,
+      "count": 3280,
       "pct": 24.1
     },
     {
       "name": "大连",
-      "count": 1738,
+      "count": 1740,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1374,
+      "count": 1375,
       "pct": 10.1
     },
     {
@@ -293,8 +293,8 @@
     },
     {
       "name": "铁岭",
-      "count": 783,
-      "pct": 5.7
+      "count": 786,
+      "pct": 5.8
     },
     {
       "name": "葫芦岛",
@@ -313,7 +313,7 @@
     },
     {
       "name": "阜新",
-      "count": 489,
+      "count": 491,
       "pct": 3.6
     },
     {
@@ -329,7 +329,7 @@
     {
       "name": "鞍山",
       "count": 402,
-      "pct": 3.0
+      "pct": 2.9
     },
     {
       "name": "盘锦",
@@ -338,24 +338,24 @@
     },
     {
       "name": "营口",
-      "count": 265,
-      "pct": 1.9
+      "count": 266,
+      "pct": 2.0
     }
   ],
   "typeDist": [
     {
       "name": "施工",
-      "count": 3227,
+      "count": 3234,
       "pct": 48.7
     },
     {
       "name": "监理",
-      "count": 1023,
+      "count": 1024,
       "pct": 15.4
     },
     {
       "name": "设计",
-      "count": 526,
+      "count": 527,
       "pct": 7.9
     },
     {
@@ -380,12 +380,12 @@
     },
     {
       "name": "勘察",
-      "count": 121,
+      "count": 122,
       "pct": 1.8
     },
     {
       "name": "造价咨询",
-      "count": 88,
+      "count": 89,
       "pct": 1.3
     },
     {
