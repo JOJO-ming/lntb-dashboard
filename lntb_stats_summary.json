@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25 09:54:05",
+  "generatedAt": "2026-12-25 13:39:27",
   "overview": {
-    "tenderTotal": 6694,
-    "bidderTotal": 7255,
-    "total": 13949,
+    "tenderTotal": 6699,
+    "bidderTotal": 7265,
+    "total": 13964,
     "cityCount": 15,
-    "totalInvestment": 44811.3,
-    "todayNew": 0,
-    "tendersWithInvest": 6687,
-    "biddersWithPrice": 6561,
+    "totalInvestment": 44814.0,
+    "todayNew": 15,
+    "tendersWithInvest": 6692,
+    "biddersWithPrice": 6571,
     "investCoverage": 99.9,
     "priceCoverage": 90.4
   },
@@ -85,34 +85,34 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 352,
-      "bidderCount": 343
+      "tenderCount": 357,
+      "bidderCount": 353
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3059,
+      "count": 3061,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2640,
+      "count": 2641,
       "pct": 18.9
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2485,
+      "count": 2489,
       "pct": 17.8
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1511,
+      "count": 1515,
       "pct": 10.8
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1500,
+      "count": 1504,
       "pct": 10.8
     },
     {
@@ -149,12 +149,12 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5023,
+      "count": 5029,
       "pct": 69.2
     },
     {
       "name": "水网",
-      "count": 1248,
+      "count": 1252,
       "pct": 17.2
     },
     {
@@ -198,7 +198,7 @@
     },
     {
       "name": "辽宁润泽建设工程有限公司",
-      "count": 26
+      "count": 27
     },
     {
       "name": "沈阳市市政工程设计研究院有限公司",
@@ -268,22 +268,22 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3281,
+      "count": 3283,
       "pct": 24.0
     },
     {
       "name": "大连",
-      "count": 1744,
+      "count": 1745,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1375,
+      "count": 1378,
       "pct": 10.1
     },
     {
       "name": "朝阳",
-      "count": 1321,
+      "count": 1325,
       "pct": 9.7
     },
     {
@@ -293,7 +293,7 @@
     },
     {
       "name": "铁岭",
-      "count": 786,
+      "count": 787,
       "pct": 5.8
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "name": "阜新",
-      "count": 491,
+      "count": 492,
       "pct": 3.6
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3237,
+      "count": 3240,
       "pct": 48.7
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "name": "设计",
-      "count": 528,
+      "count": 529,
       "pct": 7.9
     },
     {
@@ -370,8 +370,8 @@
     },
     {
       "name": "其他",
-      "count": 282,
-      "pct": 4.2
+      "count": 283,
+      "pct": 4.3
     },
     {
       "name": "检验检测",
@@ -437,8 +437,8 @@
     },
     {
       "name": "北票市",
-      "count": 232,
-      "pct": 7.3
+      "count": 236,
+      "pct": 7.4
     },
     {
       "name": "浑南区",
@@ -463,17 +463,17 @@
     {
       "name": "长兴岛",
       "count": 186,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "皇姑区",
       "count": 186,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "开原市",
       "count": 183,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "金普新区",
