@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28 09:48:24",
+  "generatedAt": "2026-12-28 13:43:13",
   "overview": {
-    "tenderTotal": 6713,
-    "bidderTotal": 7268,
-    "total": 13981,
+    "tenderTotal": 6716,
+    "bidderTotal": 7275,
+    "total": 13991,
     "cityCount": 15,
-    "totalInvestment": 44890.1,
-    "todayNew": 1,
-    "tendersWithInvest": 6706,
-    "biddersWithPrice": 6574,
+    "totalInvestment": 44893.2,
+    "todayNew": 11,
+    "tendersWithInvest": 6709,
+    "biddersWithPrice": 6581,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -85,24 +85,24 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 371,
-      "bidderCount": 356
+      "tenderCount": 374,
+      "bidderCount": 363
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3065,
+      "count": 3071,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2645,
+      "count": 2648,
       "pct": 18.9
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2489,
+      "count": 2490,
       "pct": 17.8
     },
     {
@@ -149,8 +149,8 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5031,
-      "pct": 69.2
+      "count": 5038,
+      "pct": 69.3
     },
     {
       "name": "水网",
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1747,
+      "count": 1748,
       "pct": 12.8
     },
     {
@@ -283,12 +283,12 @@
     },
     {
       "name": "朝阳",
-      "count": 1326,
+      "count": 1327,
       "pct": 9.7
     },
     {
       "name": "锦州",
-      "count": 816,
+      "count": 820,
       "pct": 6.0
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "name": "葫芦岛",
-      "count": 757,
+      "count": 759,
       "pct": 5.5
     },
     {
@@ -318,7 +318,7 @@
     },
     {
       "name": "抚顺",
-      "count": 464,
+      "count": 466,
       "pct": 3.4
     },
     {
@@ -360,8 +360,8 @@
     },
     {
       "name": "材料设备采购",
-      "count": 515,
-      "pct": 7.7
+      "count": 518,
+      "pct": 7.8
     },
     {
       "name": "工程总承包（EPC）",
