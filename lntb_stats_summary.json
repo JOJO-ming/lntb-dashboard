@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-27 17:18:50",
+  "generatedAt": "2026-12-28 09:48:24",
   "overview": {
     "tenderTotal": 6713,
-    "bidderTotal": 7267,
-    "total": 13980,
+    "bidderTotal": 7268,
+    "total": 13981,
     "cityCount": 15,
     "totalInvestment": 44890.1,
-    "todayNew": 0,
+    "todayNew": 1,
     "tendersWithInvest": 6706,
-    "biddersWithPrice": 6573,
+    "biddersWithPrice": 6574,
     "investCoverage": 99.9,
-    "priceCoverage": 90.4
+    "priceCoverage": 90.5
   },
   "monthlyTrend": [
     {
@@ -86,7 +86,7 @@
     {
       "month": "2026-12",
       "tenderCount": 371,
-      "bidderCount": 355
+      "bidderCount": 356
     }
   ],
   "sectorDist": [
@@ -97,7 +97,7 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2644,
+      "count": 2645,
       "pct": 18.9
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "城市地下管网",
-      "count": 760,
+      "count": 761,
       "pct": 10.5
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1746,
+      "count": 1747,
       "pct": 12.8
     },
     {
@@ -487,7 +487,7 @@
     },
     {
       "name": "普兰店区",
-      "count": 174,
+      "count": 175,
       "pct": 5.5
     },
     {
