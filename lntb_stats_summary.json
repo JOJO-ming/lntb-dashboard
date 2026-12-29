@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28 16:39:01",
+  "generatedAt": "2026-12-29 09:53:54",
   "overview": {
-    "tenderTotal": 6722,
-    "bidderTotal": 7283,
-    "total": 14005,
+    "tenderTotal": 6725,
+    "bidderTotal": 7290,
+    "total": 14015,
     "cityCount": 15,
-    "totalInvestment": 45208.6,
-    "todayNew": 25,
-    "tendersWithInvest": 6715,
-    "biddersWithPrice": 6589,
+    "totalInvestment": 45209.5,
+    "todayNew": 7,
+    "tendersWithInvest": 6718,
+    "biddersWithPrice": 6596,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -85,24 +85,24 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 380,
-      "bidderCount": 371
+      "tenderCount": 383,
+      "bidderCount": 378
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3075,
-      "pct": 22.0
+      "count": 3076,
+      "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2648,
+      "count": 2654,
       "pct": 18.9
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2492,
+      "count": 2493,
       "pct": 17.8
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1499,
+      "count": 1501,
       "pct": 10.7
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5045,
+      "count": 5050,
       "pct": 69.3
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "城市地下管网",
-      "count": 762,
+      "count": 764,
       "pct": 10.5
     },
     {
@@ -186,7 +186,7 @@
   "winnerRanking": [
     {
       "name": "大连泛华建设咨询管理有限公司",
-      "count": 63
+      "count": 64
     },
     {
       "name": "辽宁城建设计院有限公司",
@@ -273,17 +273,17 @@
     },
     {
       "name": "大连",
-      "count": 1748,
+      "count": 1750,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1384,
+      "count": 1385,
       "pct": 10.1
     },
     {
       "name": "朝阳",
-      "count": 1328,
+      "count": 1330,
       "pct": 9.7
     },
     {
@@ -293,12 +293,12 @@
     },
     {
       "name": "铁岭",
-      "count": 788,
+      "count": 790,
       "pct": 5.8
     },
     {
       "name": "葫芦岛",
-      "count": 761,
+      "count": 763,
       "pct": 5.6
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 564,
+      "count": 565,
       "pct": 4.1
     },
     {
@@ -345,7 +345,7 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3246,
+      "count": 3247,
       "pct": 48.6
     },
     {
@@ -355,7 +355,7 @@
     },
     {
       "name": "设计",
-      "count": 533,
+      "count": 535,
       "pct": 8.0
     },
     {
@@ -422,7 +422,7 @@
   "districtDist": [
     {
       "name": "朝阳县",
-      "count": 365,
+      "count": 366,
       "pct": 11.5
     },
     {
@@ -492,7 +492,7 @@
     },
     {
       "name": "瓦房店市",
-      "count": 162,
+      "count": 164,
       "pct": 5.1
     }
   ]
