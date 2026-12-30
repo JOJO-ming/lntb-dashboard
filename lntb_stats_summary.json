@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30 16:17:26",
+  "generatedAt": "2026-12-30 22:35:13",
   "overview": {
-    "tenderTotal": 6746,
-    "bidderTotal": 7329,
-    "total": 14075,
+    "tenderTotal": 6755,
+    "bidderTotal": 7330,
+    "total": 14085,
     "cityCount": 15,
-    "totalInvestment": 45386.9,
-    "todayNew": 19,
-    "tendersWithInvest": 6739,
-    "biddersWithPrice": 6635,
+    "totalInvestment": 45416.4,
+    "todayNew": 29,
+    "tendersWithInvest": 6748,
+    "biddersWithPrice": 6636,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -85,8 +85,8 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 404,
-      "bidderCount": 417
+      "tenderCount": 413,
+      "bidderCount": 418
     }
   ],
   "sectorDist": [
@@ -97,17 +97,17 @@
     },
     {
       "name": "供排水及污水处理",
-      "count": 2671,
+      "count": 2672,
       "pct": 19.0
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2498,
+      "count": 2499,
       "pct": 17.7
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1535,
+      "count": 1541,
       "pct": 10.9
     },
     {
@@ -117,12 +117,12 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1505,
+      "count": 1506,
       "pct": 10.7
     },
     {
       "name": "电力 & 能源工程",
-      "count": 458,
+      "count": 459,
       "pct": 3.3
     },
     {
@@ -149,7 +149,7 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5080,
+      "count": 5081,
       "pct": 69.3
     },
     {
@@ -268,17 +268,17 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3301,
+      "count": 3307,
       "pct": 24.0
     },
     {
       "name": "大连",
-      "count": 1762,
+      "count": 1763,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1395,
+      "count": 1397,
       "pct": 10.1
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "name": "阜新",
-      "count": 493,
+      "count": 494,
       "pct": 3.6
     },
     {
@@ -345,38 +345,38 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3261,
+      "count": 3262,
       "pct": 48.6
     },
     {
       "name": "监理",
-      "count": 1027,
+      "count": 1028,
       "pct": 15.3
     },
     {
       "name": "设计",
-      "count": 537,
+      "count": 539,
       "pct": 8.0
     },
     {
       "name": "材料设备采购",
-      "count": 520,
+      "count": 522,
       "pct": 7.8
     },
     {
       "name": "工程总承包（EPC）",
-      "count": 456,
+      "count": 457,
       "pct": 6.8
     },
     {
       "name": "其他",
-      "count": 285,
+      "count": 286,
       "pct": 4.3
     },
     {
       "name": "检验检测",
       "count": 198,
-      "pct": 3.0
+      "pct": 2.9
     },
     {
       "name": "勘察",
@@ -400,7 +400,7 @@
     },
     {
       "name": "设计施工总承包(EPC)",
-      "count": 33,
+      "count": 34,
       "pct": 0.5
     },
     {
@@ -427,7 +427,7 @@
     },
     {
       "name": "铁西区",
-      "count": 298,
+      "count": 299,
       "pct": 9.3
     },
     {
@@ -456,13 +456,13 @@
       "pct": 5.9
     },
     {
-      "name": "大东区",
+      "name": "金普新区",
       "count": 187,
       "pct": 5.8
     },
     {
-      "name": "金普新区",
-      "count": 186,
+      "name": "大东区",
+      "count": 187,
       "pct": 5.8
     },
     {
@@ -478,7 +478,7 @@
     {
       "name": "开原市",
       "count": 184,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "和平区",
