@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30 13:38:55",
+  "generatedAt": "2026-12-30 16:17:26",
   "overview": {
     "tenderTotal": 6746,
-    "bidderTotal": 7321,
-    "total": 14067,
+    "bidderTotal": 7329,
+    "total": 14075,
     "cityCount": 15,
     "totalInvestment": 45386.9,
-    "todayNew": 11,
+    "todayNew": 19,
     "tendersWithInvest": 6739,
-    "biddersWithPrice": 6627,
+    "biddersWithPrice": 6635,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -86,24 +86,24 @@
     {
       "month": "2026-12",
       "tenderCount": 404,
-      "bidderCount": 409
+      "bidderCount": 417
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3087,
-      "pct": 21.9
+      "count": 3092,
+      "pct": 22.0
     },
     {
       "name": "供排水及污水处理",
-      "count": 2669,
+      "count": 2671,
       "pct": 19.0
     },
     {
       "name": "市政道路 & 园区基建",
       "count": 2498,
-      "pct": 17.8
+      "pct": 17.7
     },
     {
       "name": "房屋建筑（房建）",
@@ -117,7 +117,7 @@
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1504,
+      "count": 1505,
       "pct": 10.7
     },
     {
@@ -149,12 +149,12 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5073,
+      "count": 5080,
       "pct": 69.3
     },
     {
       "name": "水网",
-      "count": 1255,
+      "count": 1256,
       "pct": 17.1
     },
     {
@@ -273,7 +273,7 @@
     },
     {
       "name": "大连",
-      "count": 1760,
+      "count": 1762,
       "pct": 12.8
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "name": "本溪",
-      "count": 566,
+      "count": 567,
       "pct": 4.1
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "name": "鞍山",
-      "count": 404,
-      "pct": 2.9
+      "count": 409,
+      "pct": 3.0
     },
     {
       "name": "盘锦",
@@ -423,11 +423,11 @@
     {
       "name": "朝阳县",
       "count": 366,
-      "pct": 11.5
+      "pct": 11.4
     },
     {
       "name": "铁西区",
-      "count": 296,
+      "count": 298,
       "pct": 9.3
     },
     {
@@ -458,7 +458,12 @@
     {
       "name": "大东区",
       "count": 187,
-      "pct": 5.9
+      "pct": 5.8
+    },
+    {
+      "name": "金普新区",
+      "count": 186,
+      "pct": 5.8
     },
     {
       "name": "长兴岛",
@@ -468,11 +473,6 @@
     {
       "name": "皇姑区",
       "count": 186,
-      "pct": 5.8
-    },
-    {
-      "name": "金普新区",
-      "count": 185,
       "pct": 5.8
     },
     {
