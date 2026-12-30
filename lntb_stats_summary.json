@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29 09:53:54",
+  "generatedAt": "2026-12-30 13:38:55",
   "overview": {
-    "tenderTotal": 6725,
-    "bidderTotal": 7290,
-    "total": 14015,
+    "tenderTotal": 6746,
+    "bidderTotal": 7321,
+    "total": 14067,
     "cityCount": 15,
-    "totalInvestment": 45209.5,
-    "todayNew": 7,
-    "tendersWithInvest": 6718,
-    "biddersWithPrice": 6596,
+    "totalInvestment": 45386.9,
+    "todayNew": 11,
+    "tendersWithInvest": 6739,
+    "biddersWithPrice": 6627,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -85,44 +85,44 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 383,
-      "bidderCount": 378
+      "tenderCount": 404,
+      "bidderCount": 409
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3076,
+      "count": 3087,
       "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2654,
-      "pct": 18.9
+      "count": 2669,
+      "pct": 19.0
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2493,
+      "count": 2498,
       "pct": 17.8
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1523,
+      "count": 1535,
       "pct": 10.9
     },
     {
       "name": "生态环保 & 农林水利",
-      "count": 1507,
-      "pct": 10.8
+      "count": 1509,
+      "pct": 10.7
     },
     {
       "name": "城市更新 & 老旧改造",
-      "count": 1501,
+      "count": 1504,
       "pct": 10.7
     },
     {
       "name": "电力 & 能源工程",
-      "count": 456,
+      "count": 458,
       "pct": 3.3
     },
     {
@@ -132,7 +132,7 @@
     },
     {
       "name": "智能化 & 城市安全",
-      "count": 211,
+      "count": 213,
       "pct": 1.5
     },
     {
@@ -149,28 +149,28 @@
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5050,
+      "count": 5073,
       "pct": 69.3
     },
     {
       "name": "水网",
-      "count": 1252,
-      "pct": 17.2
+      "count": 1255,
+      "pct": 17.1
     },
     {
       "name": "城市地下管网",
-      "count": 764,
+      "count": 768,
       "pct": 10.5
     },
     {
       "name": "新型电网",
-      "count": 117,
+      "count": 118,
       "pct": 1.6
     },
     {
       "name": "物流网",
       "count": 62,
-      "pct": 0.9
+      "pct": 0.8
     },
     {
       "name": "算力网",
@@ -186,7 +186,7 @@
   "winnerRanking": [
     {
       "name": "大连泛华建设咨询管理有限公司",
-      "count": 64
+      "count": 65
     },
     {
       "name": "辽宁城建设计院有限公司",
@@ -268,22 +268,22 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3291,
+      "count": 3301,
       "pct": 24.0
     },
     {
       "name": "大连",
-      "count": 1750,
+      "count": 1760,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1385,
+      "count": 1395,
       "pct": 10.1
     },
     {
       "name": "朝阳",
-      "count": 1330,
+      "count": 1333,
       "pct": 9.7
     },
     {
@@ -293,22 +293,22 @@
     },
     {
       "name": "铁岭",
-      "count": 790,
+      "count": 793,
       "pct": 5.8
     },
     {
       "name": "葫芦岛",
-      "count": 763,
+      "count": 769,
       "pct": 5.6
     },
     {
       "name": "丹东",
-      "count": 616,
+      "count": 617,
       "pct": 4.5
     },
     {
       "name": "本溪",
-      "count": 565,
+      "count": 566,
       "pct": 4.1
     },
     {
@@ -318,22 +318,22 @@
     },
     {
       "name": "抚顺",
-      "count": 466,
+      "count": 467,
       "pct": 3.4
     },
     {
       "name": "辽阳",
-      "count": 427,
+      "count": 429,
       "pct": 3.1
     },
     {
       "name": "鞍山",
-      "count": 402,
+      "count": 404,
       "pct": 2.9
     },
     {
       "name": "盘锦",
-      "count": 344,
+      "count": 347,
       "pct": 2.5
     },
     {
@@ -345,27 +345,27 @@
   "typeDist": [
     {
       "name": "施工",
-      "count": 3247,
+      "count": 3261,
       "pct": 48.6
     },
     {
       "name": "监理",
-      "count": 1026,
-      "pct": 15.4
+      "count": 1027,
+      "pct": 15.3
     },
     {
       "name": "设计",
-      "count": 535,
+      "count": 537,
       "pct": 8.0
     },
     {
       "name": "材料设备采购",
-      "count": 519,
+      "count": 520,
       "pct": 7.8
     },
     {
       "name": "工程总承包（EPC）",
-      "count": 454,
+      "count": 456,
       "pct": 6.8
     },
     {
@@ -380,7 +380,7 @@
     },
     {
       "name": "勘察",
-      "count": 123,
+      "count": 124,
       "pct": 1.8
     },
     {
@@ -432,12 +432,12 @@
     },
     {
       "name": "于洪区",
-      "count": 268,
+      "count": 269,
       "pct": 8.4
     },
     {
       "name": "北票市",
-      "count": 236,
+      "count": 237,
       "pct": 7.4
     },
     {
@@ -447,7 +447,7 @@
     },
     {
       "name": "昌图县",
-      "count": 193,
+      "count": 194,
       "pct": 6.1
     },
     {
@@ -471,18 +471,18 @@
       "pct": 5.8
     },
     {
+      "name": "金普新区",
+      "count": 185,
+      "pct": 5.8
+    },
+    {
       "name": "开原市",
-      "count": 183,
-      "pct": 5.7
+      "count": 184,
+      "pct": 5.8
     },
     {
       "name": "和平区",
-      "count": 182,
-      "pct": 5.7
-    },
-    {
-      "name": "金普新区",
-      "count": 182,
+      "count": 183,
       "pct": 5.7
     },
     {
