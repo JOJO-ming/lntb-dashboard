@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30 22:42:46",
+  "generatedAt": "2026-12-31 19:07:27",
   "overview": {
-    "tenderTotal": 6755,
-    "bidderTotal": 7330,
-    "total": 14085,
+    "tenderTotal": 6763,
+    "bidderTotal": 7333,
+    "total": 14096,
     "cityCount": 15,
-    "totalInvestment": 45416.4,
-    "todayNew": 29,
-    "tendersWithInvest": 6748,
-    "biddersWithPrice": 6636,
+    "totalInvestment": 45432.7,
+    "todayNew": 11,
+    "tendersWithInvest": 6756,
+    "biddersWithPrice": 6639,
     "investCoverage": 99.9,
     "priceCoverage": 90.5
   },
@@ -85,29 +85,29 @@
     },
     {
       "month": "2026-12",
-      "tenderCount": 413,
-      "bidderCount": 418
+      "tenderCount": 421,
+      "bidderCount": 421
     }
   ],
   "sectorDist": [
     {
       "name": "其他工程",
-      "count": 3092,
-      "pct": 22.0
+      "count": 3094,
+      "pct": 21.9
     },
     {
       "name": "供排水及污水处理",
-      "count": 2672,
+      "count": 2676,
       "pct": 19.0
     },
     {
       "name": "市政道路 & 园区基建",
-      "count": 2499,
+      "count": 2500,
       "pct": 17.7
     },
     {
       "name": "房屋建筑（房建）",
-      "count": 1541,
+      "count": 1543,
       "pct": 10.9
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "name": "供热工程",
-      "count": 286,
+      "count": 287,
       "pct": 2.0
     },
     {
@@ -142,14 +142,14 @@
     },
     {
       "name": "文旅 & 公服配套",
-      "count": 141,
+      "count": 142,
       "pct": 1.0
     }
   ],
   "sixNetDist": [
     {
       "name": "非六张网",
-      "count": 5081,
+      "count": 5082,
       "pct": 69.3
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "name": "城市地下管网",
-      "count": 768,
+      "count": 769,
       "pct": 10.5
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "name": "算力网",
-      "count": 41,
+      "count": 42,
       "pct": 0.6
     },
     {
@@ -268,17 +268,17 @@
   "cityDist": [
     {
       "name": "沈阳",
-      "count": 3307,
+      "count": 3309,
       "pct": 24.0
     },
     {
       "name": "大连",
-      "count": 1763,
+      "count": 1764,
       "pct": 12.8
     },
     {
       "name": "未知",
-      "count": 1397,
+      "count": 1399,
       "pct": 10.1
     },
     {
@@ -289,7 +289,7 @@
     {
       "name": "锦州",
       "count": 820,
-      "pct": 6.0
+      "pct": 5.9
     },
     {
       "name": "铁岭",
@@ -303,7 +303,7 @@
     },
     {
       "name": "丹东",
-      "count": 617,
+      "count": 618,
       "pct": 4.5
     },
     {
@@ -318,12 +318,12 @@
     },
     {
       "name": "抚顺",
-      "count": 467,
+      "count": 468,
       "pct": 3.4
     },
     {
       "name": "辽阳",
-      "count": 429,
+      "count": 430,
       "pct": 3.1
     },
     {
@@ -333,19 +333,19 @@
     },
     {
       "name": "盘锦",
-      "count": 347,
+      "count": 349,
       "pct": 2.5
     },
     {
       "name": "营口",
-      "count": 267,
+      "count": 268,
       "pct": 1.9
     }
   ],
   "typeDist": [
     {
       "name": "施工",
-      "count": 3262,
+      "count": 3265,
       "pct": 48.6
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "name": "材料设备采购",
-      "count": 522,
+      "count": 526,
       "pct": 7.8
     },
     {
@@ -370,7 +370,7 @@
     },
     {
       "name": "其他",
-      "count": 286,
+      "count": 287,
       "pct": 4.3
     },
     {
