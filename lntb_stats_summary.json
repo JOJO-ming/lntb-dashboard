@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31 19:21:01",
+  "generatedAt": "2027-01-01 22:22:13",
   "overview": {
     "tenderTotal": 6763,
     "bidderTotal": 7333,
     "total": 14096,
     "cityCount": 15,
     "totalInvestment": 45432.7,
-    "todayNew": 11,
+    "todayNew": 0,
     "tendersWithInvest": 6756,
     "biddersWithPrice": 6639,
     "investCoverage": 99.9,
